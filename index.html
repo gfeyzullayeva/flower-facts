@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Unique Flower Facts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🌸 Unique Flower Facts</h1>
+      <p class="tagline">Discover rare and fascinating flowers from around the world.</p>
+    </header>
+
+    <main class="card">
+      <div class="flower-header">
+        <div>
+          <h2 id="flowerName">Click the button to begin</h2>
+          <p id="scientificName" class="scientific"></p>
+        </div>
+        <span id="rarityBadge" class="badge">Rarity</span>
+      </div>
+
+      <p id="factText" class="fact-text">
+        Press <strong>New Fact</strong> to see your first flower.
+      </p>
+
+      <div class="meta">
+        <div>
+          <span class="meta-label">Region</span>
+          <span id="regionText" class="meta-value">—</span>
+        </div>
+        <div>
+          <span class="meta-label">Facts viewed</span>
+          <span id="counter" class="meta-value">0</span>
+        </div>
+      </div>
+
+      <button id="newFactBtn">New Fact</button>
+    </main>
+
+    <footer>
+      <small>Made with HTML, CSS &amp; JavaScript 🌺</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
